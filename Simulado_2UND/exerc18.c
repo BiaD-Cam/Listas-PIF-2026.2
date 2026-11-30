@@ -21,7 +21,7 @@ int main(void) {
     int idxMaior = 0;
 
     for (int i = 0; i < QTD; i++) {
-        printf("=== Funcionario %d ===\n", i + 1);
+        printf("Funcionario %d \n", i + 1);
         printf("Nome: ");
         scanf(" %49[^\n]", funcs[i].nome);
         printf("Codigo: ");
@@ -38,15 +38,15 @@ int main(void) {
 
     media = somaSalarios / QTD;
 
-    printf("\nFuncionario com maior salario: %s (Codigo: %d) - R$ %.2f\n",
+    printf("\nFuncionário com maior salário: %s (Codigo: %d) - R$ %.2f\n",
            funcs[idxMaior].nome, funcs[idxMaior].codigo, funcs[idxMaior].salario);
     printf("Media salarial: R$ %.2f\n", media);
 
-    printf("\nFuncionarios com salario abaixo da media (reajuste de 10%%):\n");
+    printf("\nFuncionários com salário abaixo da média (reajuste de 10%%):\n");
     for (int i = 0; i < QTD; i++) {
         if (funcs[i].salario < media) {
             float novoSalario = funcs[i].salario * 1.10f;
-            printf("%s (Codigo: %d) - Novo salario: R$ %.2f\n",
+            printf("%s (Codigo: %d) - Novo salário: R$ %.2f\n",
                    funcs[i].nome, funcs[i].codigo, novoSalario);
         }
     }

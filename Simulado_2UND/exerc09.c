@@ -22,7 +22,7 @@ int main(void) {
     scanf("%f", &altura);
 
     if (altura <= 0.0f) {
-        printf("Altura invalida!\n");
+        printf("Altura inválida!\n");
         return 1;
     }
 
@@ -39,12 +39,12 @@ float calculaIMC(float peso, float altura) {
 
 void classificaIMC(float imc) {
     if (imc < 18.5f) {
-        printf("Classificacao: Abaixo do peso\n");
+        printf("Classificação: Abaixo do peso\n");
     } else if (imc < 25.0f) {
-        printf("Classificacao: Peso normal\n");
+        printf("Classificação: Peso normal\n");
     } else if (imc < 30.0f) {
-        printf("Classificacao: Sobrepeso\n");
+        printf("Classificação: Sobrepeso\n");
     } else {
-        printf("Classificacao: Obesidade\n");
+        printf("Classificação: Obesidade\n");
     }
 }

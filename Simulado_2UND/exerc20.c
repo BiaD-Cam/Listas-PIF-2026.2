@@ -13,7 +13,6 @@ typedef struct {
     int minuto;
 } Horario;
 
-/* Protótipo da função declarado antes da main() */
 int duracao(Horario ini, Horario fim);
 
 int main(void) {

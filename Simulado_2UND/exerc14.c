@@ -7,7 +7,6 @@ que não sejam letras devem ser mantidos. Exiba o resultado com puts().
 
 #include <stdio.h>
 
-/* Declaração explícita caso o compilador utilize padrão C11 ou superior */
 char *gets(char *s);
 
 int main(void) {
@@ -20,7 +19,6 @@ int main(void) {
     printf("Digite o valor do deslocamento k: ");
     scanf("%d", &k);
 
-    /* Normaliza o deslocamento para o intervalo [0, 25], inclusive para k negativo */
     int deslocamento = ((k % 26) + 26) % 26;
 
     for (int i = 0; mensagem[i] != '\0'; i++) {

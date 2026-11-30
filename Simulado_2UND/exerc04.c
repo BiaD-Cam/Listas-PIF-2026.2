@@ -23,7 +23,6 @@ int main(void) {
     printf("Digite o valor solicitado (R$): ");
     scanf("%f", &valorSolicitado);
 
-    /* Verifica primeiro os critérios básicos de idade e renda mínima */
     if (idade >= 18 && idade <= 70 && renda >= 2000.0f) {
         if (valorSolicitado <= 10.0f * renda) {
             printf("Empréstimo aprovado!\n");

@@ -6,16 +6,15 @@ números primos de 1 até N. Declare o protótipo da função antes da main().
 
 #include <stdio.h>
 
-/* Protótipo da função declarado antes da main() */
 int ehPrimo(int n);
 
 int main(void) {
     int n;
 
-    printf("Digite um numero inteiro N: ");
+    printf("Digite um número inteiro N: ");
     scanf("%d", &n);
 
-    printf("Numeros primos de 1 ate %d:\n", n);
+    printf("Números primos de 1 até %d:\n", n);
     for (int i = 1; i <= n; i++) {
         if (ehPrimo(i)) {
             printf("%d ", i);
@@ -30,8 +29,7 @@ int ehPrimo(int n) {
     if (n <= 1) {
         return 0;
     }
-    /* Testa divisores de 2 até a raiz quadrada de n */
-    for (int i = 2; i * i <= n; i++) {
+    for (int i = 2; i * i <= n; i++) { /* Testa divisores de 2 até a raiz quadrada de n */
         if (n % i == 0) {
             return 0;
         }

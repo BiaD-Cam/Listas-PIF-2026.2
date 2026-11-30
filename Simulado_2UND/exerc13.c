@@ -29,7 +29,6 @@ int main(void) {
         printf("Loja %d: %d unidades\n", i + 1, totalLoja);
     }
 
-    /* Identifica o produto com maior total acumulado nas 4 lojas */
     for (int j = 1; j < 3; j++) {
         if (totalProduto[j] > totalProduto[produtoMaisVendido]) {
             produtoMaisVendido = j;

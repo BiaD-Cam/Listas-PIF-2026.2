@@ -32,19 +32,15 @@ int main(void) {
 }
 
 int somaDigitos(int n) {
-    /* Caso base: número com apenas um dígito */
-    if (n < 10) {
+    if (n < 10) {  /* Caso base: número com apenas um dígito */
         return n;
     }
-    /* Passo recursivo: último dígito + soma dos dígitos restantes */
-    return (n % 10) + somaDigitos(n / 10);
+    return (n % 10) + somaDigitos(n / 10); /* último dígito + soma dos dígitos restantes */
 }
 
 long potencia(int base, int exp) {
-    /* Caso base: qualquer base elevada a 0 é 1 */
-    if (exp == 0) {
+    if (exp == 0) { /*qualquer base elevada a 0 é 1 */
         return 1;
     }
-    /* Passo recursivo: base * base^(exp - 1) */
-    return (long)base * potencia(base, exp - 1);
+    return (long)base * potencia(base, exp - 1); /* base * base^(exp - 1) */
 }
